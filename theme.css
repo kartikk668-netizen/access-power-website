@@ -467,3 +467,21 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
  .hero-proof{flex-wrap:wrap}
  .hero-bottom span:nth-child(2){display:none}
 }
+
+
+/* APS visiting-card logo: full mark, transparent artwork, no badge or frame. */
+.nav-wrap .brand{width:238px;min-width:238px;display:flex;align-items:center}
+.nav-wrap .brand .aps-logo{display:block;width:100%;height:auto;max-height:72px;object-fit:contain;background:transparent;border:0;border-radius:0;padding:0;mix-blend-mode:normal}
+.about-mark{display:flex;align-items:center;justify-content:center;min-width:0}
+.about-mark img{display:block;width:min(100%,360px);height:auto;object-fit:contain;background:transparent;border:0;padding:0;filter:none}
+@media(max-width:900px){
+ .nav-wrap .brand{width:205px;min-width:205px}
+ .nav-wrap .brand .aps-logo{max-height:64px}
+ .about-mark img{width:min(100%,300px)}
+}
+@media(max-width:680px){
+ .nav-wrap .brand{width:172px;min-width:172px}
+ .nav-wrap .brand .aps-logo{max-height:52px}
+ .about-mark{justify-content:flex-start}
+ .about-mark img{width:min(100%,270px)}
+}
