@@ -535,3 +535,36 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
     max-width:148px !important;max-height:48px !important;
   }
 }
+
+
+/* Clean text-only brand after removing the visiting-card image logo. */
+.site-header .nav-wrap > a.brand.brand-text{
+  width:210px !important;min-width:210px !important;max-width:210px !important;
+  height:auto !important;flex:0 0 210px !important;
+  display:flex !important;flex-direction:column !important;align-items:flex-start !important;
+  justify-content:center !important;gap:5px !important;text-decoration:none !important;
+  overflow:visible !important;transform:none !important;
+}
+.site-header .brand-text span{
+  color:#fff !important;font:800 22px/1 'Manrope',sans-serif !important;
+  letter-spacing:.045em !important;white-space:nowrap;
+}
+.site-header .brand-text small{
+  color:#9eb5c9 !important;font:700 8px/1.2 'Manrope',sans-serif !important;
+  letter-spacing:.13em !important;white-space:nowrap;
+}
+.about-mark-text{
+  display:flex;align-items:center;justify-content:center;
+  color:#d0dce5;font:900 clamp(100px,18vw,220px)/.8 'Barlow Condensed',sans-serif;
+  letter-spacing:-.08em;text-shadow:2px 2px 0 #fff,-2px -2px 0 #c0cfda;
+}
+@media(max-width:900px){
+ .site-header .nav-wrap > a.brand.brand-text{width:185px !important;min-width:185px !important;max-width:185px !important;flex-basis:185px !important}
+ .site-header .brand-text span{font-size:19px !important}
+ .site-header .brand-text small{font-size:7px !important}
+}
+@media(max-width:680px){
+ .site-header .nav-wrap > a.brand.brand-text{width:158px !important;min-width:158px !important;max-width:158px !important;flex-basis:158px !important}
+ .site-header .brand-text span{font-size:17px !important}
+ .site-header .brand-text small{font-size:6px !important;letter-spacing:.1em !important}
+}
