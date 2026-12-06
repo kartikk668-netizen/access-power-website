@@ -493,3 +493,45 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .nav-wrap .brand .aps-logo{transform:translateX(-3.2%)}
 .about-mark{justify-content:center}
 .about-mark img{transform:translateX(-3.2%)}
+
+
+/* Final header fit: keep the full visiting-card logo comfortably inside the nav row. */
+.site-header .nav-wrap > a.brand{
+  width:184px !important;
+  min-width:184px !important;
+  max-width:184px !important;
+  height:58px !important;
+  flex:0 0 184px !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  overflow:visible !important;
+}
+.site-header .nav-wrap > a.brand > img.aps-logo{
+  display:block !important;
+  width:100% !important;
+  max-width:184px !important;
+  height:auto !important;
+  max-height:58px !important;
+  object-fit:contain !important;
+  transform:none !important;
+  margin:0 !important;
+}
+@media(max-width:900px){
+  .site-header .nav-wrap > a.brand{
+    width:166px !important;min-width:166px !important;max-width:166px !important;
+    flex-basis:166px !important;height:54px !important;
+  }
+  .site-header .nav-wrap > a.brand > img.aps-logo{
+    max-width:166px !important;max-height:54px !important;
+  }
+}
+@media(max-width:680px){
+  .site-header .nav-wrap > a.brand{
+    width:148px !important;min-width:148px !important;max-width:148px !important;
+    flex-basis:148px !important;height:48px !important;
+  }
+  .site-header .nav-wrap > a.brand > img.aps-logo{
+    max-width:148px !important;max-height:48px !important;
+  }
+}
