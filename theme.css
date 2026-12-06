@@ -485,3 +485,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
  .about-mark{justify-content:flex-start}
  .about-mark img{width:min(100%,270px)}
 }
+
+
+/* Optical alignment correction: the left cyan sweep makes the mark's visual
+   mass sit right of its canvas centre. Nudge the artwork left inside its slot. */
+.nav-wrap .brand{justify-content:center}
+.nav-wrap .brand .aps-logo{transform:translateX(-3.2%)}
+.about-mark{justify-content:center}
+.about-mark img{transform:translateX(-3.2%)}
