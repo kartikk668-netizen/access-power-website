@@ -5,7 +5,7 @@
 <meta name="theme-color" content="#06152b">
 <meta name="description" content="Access Power Solution Service LLP supplies, services and repairs UPS systems and batteries across Mumbai.">
 <title>Access Power | UPS & Battery Solutions</title>
-<link rel="stylesheet" href="./theme.css?v=20261206-4">
+<link rel="stylesheet" href="./theme.css?v=20261206-5">
 <script src="https://cdn.tailwindcss.com"></script>
 <script src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
 </head>
@@ -110,11 +110,10 @@
     <template x-for="product in visibleProducts" :key="product.id">
       <button class="product-card" @click="openProduct(product)">
         <div class="product-visual photo-visual" :class="product.visual"><img class="catalog-photo" x-show="product.image" :src="product.image" :alt="product.name" loading="eager" decoding="async" @error="$event.target.style.display='none'"><span class="product-brand" x-text="product.brand"></span><span class="visual-code" x-text="product.code"></span></div>
-        <div class="product-info"><div class="product-meta"><span x-text="product.category"></span><span class="arrow">↗</span></div><h3 x-text="product.name"></h3><p x-text="product.short"></p><div class="product-bottom"><strong x-text="product.price"></strong><span>VIEW DETAILS</span></div></div>
+        <div class="product-info"><div class="product-meta"><span x-text="product.category"></span><span class="arrow">↗</span></div><h3 x-text="product.name"></h3><p x-text="product.short"></p><div class="product-bottom"><span>VIEW DETAILS</span></div></div>
       </button>
     </template>
   </div>
-  <p class="price-note">Indicative online listing prices observed on Schneider Electric India's eShop (November 2026): APC BX600I-IN ₹3,363, BVX2200LI-IN ₹15,027 and SRV3KUXI-IN ₹47,613. These are not APS quotations and may change with tax, stock, seller and promotion. Other models are quoted on request. Confirm the exact model and final price with APS before ordering.</p>
 </section>
 
 <section class="brand-feature">
@@ -171,9 +170,8 @@
     <h2 x-text="selectedProduct?.name"></h2>
     <p class="modal-code" x-text="selectedProduct?.code"></p>
     <p class="modal-description" x-text="selectedProduct?.description"></p>
-    <div class="modal-price"><span>PUBLIC LISTING / INDICATIVE</span><strong x-text="selectedProduct?.price"></strong></div>
     <div class="modal-actions"><a class="btn-primary" :href="selectedProduct?.url" target="_blank" rel="noopener">Full product details at manufacturer <span>↗</span></a><a class="btn-outline" :href="enquiryLink(selectedProduct)" target="_blank" rel="noopener">Enquire about this product</a></div>
-    <p class="modal-footnote">Manufacturer pages contain the complete specifications, current documentation and product information. Availability and final pricing are confirmed by APS.</p>
+    <p class="modal-footnote">Manufacturer pages contain the complete specifications, current documentation and product information. Contact APS to confirm availability and product suitability.</p>
   </section>
 </div>
 <script src="./app.js"></script>
