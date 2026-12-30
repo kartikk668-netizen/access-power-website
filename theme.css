@@ -853,3 +853,47 @@ button,a{touch-action:manipulation}
   .about-mark.about-mark-text{width:min(100%,320px)}
   .footer-main .footer-logo{width:190px}
 }
+
+
+/* Header contrast refinement: white band lets every transparent APS logo colour remain visible. */
+.site-header{
+  background:#ffffff!important;
+  color:#047002!important;
+  border-bottom:3px solid #78CD05;
+}
+.site-header .topline{
+  background:#035902!important;
+  color:#ffffff!important;
+  border-bottom:0!important;
+}
+.site-header .nav-wrap{
+  background:#ffffff!important;
+}
+.site-header .brand{
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+  padding:0!important;
+}
+.site-header .nav{
+  color:#047002!important;
+}
+.site-header .nav a{
+  color:#047002!important;
+}
+.site-header .nav a:hover{
+  color:#CF0102!important;
+}
+.site-header .mobile-toggle span{
+  background:#047002!important;
+}
+@media(max-width:680px){
+  .site-header .nav{
+    background:#ffffff!important;
+    border-top:1px solid #78CD05!important;
+  }
+  .site-header .nav a{
+    color:#047002!important;
+    border-bottom-color:#dcebd5!important;
+  }
+}
