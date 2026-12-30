@@ -909,3 +909,11 @@ button,a{touch-action:manipulation}
 @keyframes aps-wa-pulse{0%{transform:scale(.92);opacity:.8}75%,100%{transform:scale(1.35);opacity:0}}
 @media(max-width:680px){.aps-whatsapp-float{right:18px;bottom:max(20px,env(safe-area-inset-bottom));width:58px;height:58px}.aps-whatsapp-float svg{width:32px;height:32px}}
 @media(prefers-reduced-motion:reduce){.aps-whatsapp-float:before{animation:none}}
+
+
+/* APS social links in footer */
+.aps-social-links{display:flex;align-items:center;gap:13px;margin:24px 0 4px}
+.aps-social-links a{width:42px;height:42px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.28);border-radius:50%;color:#fff;text-decoration:none;transition:background .2s ease,border-color .2s ease,transform .2s ease}
+.aps-social-links a:hover{background:#78CD05;border-color:#78CD05;color:#022901;transform:translateY(-3px)}
+.aps-social-links svg{width:19px;height:19px;fill:currentColor}
+@media(max-width:680px){.aps-social-links{margin:20px 0 8px;gap:11px}.aps-social-links a{width:40px;height:40px}}
