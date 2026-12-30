@@ -897,3 +897,10 @@ button,a{touch-action:manipulation}
     border-bottom-color:#dcebd5!important;
   }
 }
+
+
+/* Floating WhatsApp contact shortcut */
+.aps-whatsapp-float{position:fixed;right:24px;bottom:24px;z-index:9999;display:flex;align-items:center;gap:10px;padding:13px 18px;border-radius:999px;background:#25D366;color:#fff!important;text-decoration:none!important;font:700 14px/1.2 inherit;box-shadow:0 8px 24px rgba(0,0,0,.22);transition:transform .2s ease,box-shadow .2s ease}
+.aps-whatsapp-float:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.28)}
+.aps-whatsapp-float svg{width:25px;height:25px;fill:currentColor;flex:0 0 auto}
+@media(max-width:680px){.aps-whatsapp-float{right:16px;bottom:16px;padding:13px;border-radius:50%}.aps-whatsapp-float span{display:none}.aps-whatsapp-float svg{width:27px;height:27px}}
